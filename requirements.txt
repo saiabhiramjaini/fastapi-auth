@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+
+# Database / ORM
+SQLAlchemy
+greenlet
+asyncpg
+
+# Environment variables
+python-dotenv
+
+# Password hashing
+passlib[bcrypt]>=1.7.4
+
+# JWT
+pyjwt
+
+# Pydantic (FastAPI uses it internally)
+pydantic
+email-validator
